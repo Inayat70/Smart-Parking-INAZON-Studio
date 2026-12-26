@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Parkly: Start C++ backend",
+      "type": "shell",
+      "command": "${workspaceFolder}\\start_backend.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "Parkly: Start React frontend",
+      "type": "shell",
+      "command": "${workspaceFolder}\\start_frontend.bat",
+      "problemMatcher": []
+    }
+  ]
+}

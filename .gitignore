@@ -1,0 +1,8 @@
+frontend/node_modules/
+frontend/dist/
+backend/build/
+backend/active_records.csv
+backend/parking_history.csv
+active_records.csv
+parking_history.csv
+settings.txt
